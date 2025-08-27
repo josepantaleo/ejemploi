@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usina Solar CEMDO I</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body class="tema-oscuro">
+
+<header>
+    <div class="logo">
+        <img src="logo_Cemdo.png.webp" alt="Logo CEMDO">
+    </div>
+    <h1>Usina Solar Fotovoltaica CEMDO I</h1>
+    <p>Energía limpia para Villa Dolores y la región</p>
+    <button id="toggleTema">Modo Claro</button>
+</header>
+
+<nav>
+    <a href="#info">Información</a>
+    <a href="#galeria">Galería</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#trivia">Trivia</a>
+</nav>
+
+<!-- Sección Información -->
+<section id="info">
+    <h2>Sobre la Usina Solar</h2>
+    <p>El “Parque Solar Papa Francisco”, sede de la futura Usina Solar Fotovoltaica CEMDO I, honra el legado del Papa Francisco, quien impulsó con firmeza la economía solidaria y el cuidado de nuestra Casa Común. De manera simbólica y conmovedora, la presentación pública del proyecto coincidió con su fallecimiento, dotando a esta iniciativa de un profundo valor comunitario, ecológico y espiritual, y recordándonos que la sostenibilidad y la tecnología pueden ser expresión de responsabilidad y compromiso colectivo.</p>
+    <br>
+    <p>La Usina Solar CEMDO I es un proyecto de energía fotovoltaica ubicado en Mina Clavero, Córdoba, que aporta electricidad limpia y renovable a la comunidad.</p>
+    <ul>
+        <li>Capacidad instalada: 2 MW</li>
+        <li>Paneles solares de alta eficiencia</li>
+        <li>Beneficios ambientales y económicos</li>
+    </ul>
+    <p>Más información en <a href="https://www.cemdo.com.ar" target="_blank">Cooperativa CEMDO</a>.</p>
+</section>
+
+<!-- Galería -->
+<section id="galeria">
+    <h2>Galería</h2>
+    <div class="imagenes">
+        <img src="usina1.jpg" alt="Panel solar 1" class="img-galeria">
+        <img src="usina2.jpg" alt="Panel solar 2" class="img-galeria">
+        <img src="usina3.jpg" alt="Usina aérea" class="img-galeria">
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span id="cerrar">&times;</span>
+    <img id="imgLightbox" src="" alt="Imagen ampliada">
+</div>
+
+<!-- Ubicación -->
+<section id="ubicacion">
+    <h2>Ubicación Geográfica</h2>
+    <p>La Usina Solar CEMDO I se encuentra en Mina Clavero, Córdoba, Argentina.</p>
+    <div id="mapa"></div>
+</section>
+
+<!-- Trivia -->
+<section id="trivia">
+    <h2>Trivia sobre Energía Solar</h2>
+    <p>¿Qué porcentaje de la energía de Argentina proviene de fuentes solares aproximadamente?</p>
+    <div>
+        <button class="respuesta" data-correcta="false">2%</button>
+        <button class="respuesta" data-correcta="true">5%</button>
+        <button class="respuesta" data-correcta="false">10%</button>
+    </div>
+    <p id="feedback"></p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>Desarrollado por IPEM 146 "Centenario" | <a href="https://www.cemdo.com.ar" target="_blank">Cooperativa CEMDO</a></p>
+    <p>Parsons Tiziano - Ugolini Gianlucas - Lucero Valentín - Orozco Jeremias </p>
+    <div class="redes">
+        <a href="https://www.facebook.com/cemdo" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/cemdo" target="_blank">Instagram</a>
+        <a href="https://www.twitter.com/cemdo" target="_blank">Twitter</a>
+    </div>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
